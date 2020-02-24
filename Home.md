@@ -8,7 +8,7 @@
 - [XGC website](https://hbps.pppl.gov/computing/xgc-1)
 - [GENE website](http://genecode.org/)
 - [GEM website](https://www.colorado.edu/center/cips/research/plasma-theory-and-simulation/gem-electromagnetic-gyrokinetic-turbulence-simulation)
-- adios2 [documentation](https://adios2.readthedocs.io/) and [github](https://github.com/ornladios/adios2]
+- ADIOS2 [documentation](https://adios2.readthedocs.io/) and [github](https://github.com/ornladios/adios2)
 
 ### Internal
 
