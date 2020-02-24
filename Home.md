@@ -4,7 +4,7 @@
 
 ### Public
 
-- WDMapp [website](https://sites.google.com/pppl.gov/ecpwdmapp)
+- [WDMapp website](https://sites.google.com/pppl.gov/ecpwdmapp)
 - [XGC website](https://hbps.pppl.gov/computing/xgc-1)
 - [GENE website](http://genecode.org/)
 - [GEM website](https://www.colorado.edu/center/cips/research/plasma-theory-and-simulation/gem-electromagnetic-gyrokinetic-turbulence-simulation)
