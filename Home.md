@@ -17,4 +17,5 @@
 - [gene-dev gitlab repo](https://gitlab.mpcdf.mpg.de/GENE/gene-dev)
 - [WDM-ECP slack](https://wdm-ecp.slack.com)
 - [ECP confluence](https://confluence.exascaleproject.org/display/ADSE12)
+- [SCOREC/wdmapp_coupling github repo](https://github.com/SCOREC/wdmapp_coupling) (contains couplers/drivers, copies of xgc, gene)
 
