@@ -1,2 +1,2 @@
 - [UT project plan in preparation for the June 2020 milestone](https://drive.google.com/file/d/0ByAEVckCARhcc1FSQkpKUTBmdDlBWGZNX1JWaFUzazZ6bXV3/view)
-- [Gabriele's notes]
+- [Gabriele's notes on GENE-XGC coupling](GENE_XGC.pdf)
